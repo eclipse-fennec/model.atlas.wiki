@@ -1,6 +1,6 @@
 # Feature Overview & Roadmap
 
-This document outlines the functionalities of the Fennec architecture, dividing them into already implemented and planned features, partly based on the analysis of the requirements document for DIN SPEC 91377.
+This document outlines the functionalities of the Fennec architecture, dividing them into already implemented and planned features.
 
 ## Current Features (Already implemented or partially implemented)
 
@@ -8,7 +8,7 @@ This section summarizes the functionalities that your architecture, especially c
 
 ### 1. Core Functions
 
-According to the requirements document, these components and functions are already implemented in various prototypes and are currently migrated to the model atlas and compliant with DIN SPEC 91377:
+According to the requirements document, these components and functions are already implemented in various prototypes and are currently migrated to the model atlas:
 
 - **Central Model Management (MDM):** You operate a central **Fennec Model Atlas** that provides metamodels via REST and GraphQL interfaces.
 - **Metamodeling & Schemas:** You use **Ecore** and can generate **JSON Schema** and **XSD** from it, fulfilling the requirement for machine-readable schemas.
@@ -29,7 +29,7 @@ According to the requirements document, these components and functions are alrea
 
 ### 2. Partially Implemented Functions
 
-These functions exist conceptually or are in development but are not yet fully implemented in accordance with DIN SPEC 91377:
+These functions exist conceptually or are in development but are not yet fully implemented:
 
 - **Automation of the Metadata Lifecycle:** There is a demonstrator that can do this. It supports, among other things, versioning and various timestamps. The metadata is indexed and made quickly available for, e.g., UI frontends.
 - **Formalization of Governance:** Establishment of a formalized, automated release workflow that can integrate additional tools/extensions [and] defines roles/responsibilities. Currently Draft - Approve - Release with post-release callbacks.
