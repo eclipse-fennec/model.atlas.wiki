@@ -43,6 +43,7 @@ These functions exist conceptually or are in development but are not yet fully i
 
 This section lists all requirements and recommendations from your document that were marked as "open" or recommended as explicit next steps.
 
+- **Confluent API**: Integrate confluent API to resolve models in e.g. Kafka
 - **Regular Checks**: Executing actions not only during the pure model lifecycle but also externally via cron-based jobs.
 - **Configurable, Arbitrary Meta-Model Registries**: Arbitrarily configurable registry instances for metadata models (ORM mapping, data protection mapping, ...). These should be available via REST so that other system components can retrieve these meta-models at any time.
 - **Indexing**: Ecore models will be fully indexed in Lucene and can be searched. This can be used for recommendations at modeling time.
