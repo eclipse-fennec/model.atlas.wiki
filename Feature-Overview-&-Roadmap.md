@@ -8,7 +8,7 @@ This section summarizes the functionalities that your architecture, especially c
 
 ### 1. Core Functions
 
-According to the requirements document, these components and functions are already implemented and compliant with DIN SPEC 91377:
+According to the requirements document, these components and functions are already implemented in various prototypes and are currently migrated to the model atlas and compliant with DIN SPEC 91377:
 
 - **Central Model Management (MDM):** You operate a central **Fennec Model Atlas** that provides metamodels via REST and GraphQL interfaces.
 - **Metamodeling & Schemas:** You use **Ecore** and can generate **JSON Schema** and **XSD** from it, fulfilling the requirement for machine-readable schemas.
